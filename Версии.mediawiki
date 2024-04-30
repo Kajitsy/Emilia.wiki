@@ -39,7 +39,7 @@
       <td>https://github.com/Kajitsy/Emilia/releases/tag/1.0.0</td>
     </tr>
     <tr>
-      <td rowspan="10">Emilia</td>
+      <td rowspan="3">Emilia</td>
       <td>2.0 (N/A)</td>
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
@@ -60,14 +60,24 @@
       <td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.0</td>
     </tr>
     <tr>
-      <td>Pre2.1.1 (241904)</td>
+      <td>2.1.1 (242804)<br>2.1.2 (242804)</td>
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
       <td>Chatacter.AI и Gemini 1.5</td>
       <td>Присутствует</td>
-      <td>RU</td>
-      <td>https://github.com/Kajitsy/Emilia/releases/tag/241904</td>
+      <td>RU/EN</td><td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.1<br>https://github.com/Kajitsy/Emilia/releases/tag/2.1.2</td>
+    </tr>
+    <tr>
+      <td rowspan="10">Emilia MicaStyle</td>
+      <td>Exclusive (243004)</td>
+      <td>Текстовый и голосовой</td>
+      <td>Графический - PySide6</td>
+      <td>Silero TTS</td>
+      <td>Chatacter.AI и Gemini 1.5</td>
+      <td>Присутствует</td>
+      <td>RU/EN</td>
+      <td>https://github.com/Kajitsy/Emilia/tree/EmiliaMicaStyle</td>
     </tr>
   </tbody>
 </table>
