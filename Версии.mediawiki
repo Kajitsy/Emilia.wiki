@@ -17,7 +17,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>Soul of Waifu</td>
+      <td rowspan="2">Soul of Waifu</td>
       <td>N/A</td>
       <td>Текстовый и голосовой</td>
       <td>Консольный</td>
@@ -26,6 +26,16 @@
       <td>Присутствует</td>
       <td>RU/EN</td>
       <td>https://github.com/jofizcd/Soul-of-Waifu</td>
+    </tr>
+    <tr>
+      <td>Фикс оригинала</td>
+      <td>Текстовый и голосовой</td>
+      <td>Консольный</td>
+      <td>Silero TTS</td>
+      <td>Chatacter.AI</td>
+      <td>Присутствует</td>
+      <td>RU/EN</td>
+      <td>https://github.com/Kajitsy/Soul-of-Waifu</td>
     </tr>
     <tr>
       <td>Soul of Waifu GUI</td>
