@@ -22,7 +22,7 @@
       <td>Текстовый и голосовой</td>
       <td>Консольный</td>
       <td>ElevenLabs и Silero TTS</td>
-      <td>Chatacter.AI</td>
+      <td>Character.AI</td>
       <td>Присутствует</td>
       <td>RU/EN</td>
       <td>https://github.com/jofizcd/Soul-of-Waifu</td>
@@ -32,7 +32,7 @@
       <td>Текстовый и голосовой</td>
       <td>Консольный</td>
       <td>Silero TTS</td>
-      <td>Chatacter.AI</td>
+      <td>Character.AI</td>
       <td>Присутствует</td>
       <td>RU/EN</td>
       <td>https://github.com/Kajitsy/Soul-of-Waifu</td>
@@ -43,7 +43,7 @@
       <td>Голосовой</td>
       <td>Графический - tkinter</td>
       <td>Silero TTS</td>
-      <td>Chatacter.AI</td>
+      <td>Character.AI</td>
       <td>Отсутствует</td>
       <td>RU</td>
       <td>https://github.com/Kajitsy/Emilia/releases/tag/1.0.0</td>
@@ -54,7 +54,7 @@
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
-      <td>Chatacter.AI</td>
+      <td>Character.AI</td>
       <td>Отсутствует</td>
       <td>RU</td>
       <td>https://github.com/Kajitsy/Emilia/releases/tag/240804</td>
@@ -64,7 +64,7 @@
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
-      <td>Chatacter.AI и Gemini 1.5</td>
+      <td>Character.AI и Gemini 1.5</td>
       <td>Отсутствует</td>
       <td>RU</td>
       <td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.0</td>
@@ -74,7 +74,7 @@
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
-      <td>Chatacter.AI и Gemini 1.5</td>
+      <td>Character.AI и Gemini 1.5</td>
       <td>Присутствует</td>
       <td>RU/EN</td><td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.1<br>https://github.com/Kajitsy/Emilia/releases/tag/2.1.2</td>
     </tr>
@@ -84,7 +84,7 @@
       <td>Текстовый и голосовой</td>
       <td>Графический - PySide6</td>
       <td>Silero TTS</td>
-      <td>Chatacter.AI и Gemini 1.5</td>
+      <td>Character.AI и Gemini 1.5</td>
       <td>Присутствует</td>
       <td>RU/EN</td>
       <td>https://github.com/Kajitsy/Emilia/tree/EmiliaMicaStyle</td>
