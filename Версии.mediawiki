@@ -23,19 +23,19 @@
       <td>Консольный</td>
       <td>ElevenLabs и Silero TTS</td>
       <td>Character.AI</td>
-      <td>Присутствует</td>
+      <td>:white_check_mark:</td>
       <td>RU/EN</td>
       <td>https://github.com/jofizcd/Soul-of-Waifu</td>
     </tr>
     <tr>
-      <td>Фикс оригинала</td>
+      <td>1.0.0</td>
       <td>Текстовый и голосовой</td>
-      <td>Консольный</td>
-      <td>Silero TTS</td>
+      <td>Графический - PyQt6</td>
+      <td>ElevenLabs, Chracter.AI, SileroTTS</td>
       <td>Character.AI</td>
-      <td>Присутствует</td>
+      <td>:white_check_mark:</td>
       <td>RU/EN</td>
-      <td>https://github.com/Kajitsy/Soul-of-Waifu</td>
+      <td>https://github.com/jofizcd/Soul-of-Waifu/releases/tag/v1.0.0</td>
     </tr>
     <tr>
       <td>Soul of Waifu GUI</td>
@@ -44,18 +44,18 @@
       <td>Графический - tkinter</td>
       <td>Silero TTS</td>
       <td>Character.AI</td>
-      <td>Отсутствует</td>
+      <td>No</td>
       <td>RU</td>
       <td>https://github.com/Kajitsy/Emilia/releases/tag/1.0.0</td>
     </tr>
     <tr>
-      <td rowspan="3">Emilia</td>
+      <td rowspan="5">Emilia</td>
       <td>2.0 (N/A)</td>
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
       <td>Character.AI</td>
-      <td>Отсутствует</td>
+      <td>No</td>
       <td>RU</td>
       <td>https://github.com/Kajitsy/Emilia/releases/tag/240804</td>
     </tr>
@@ -65,18 +65,38 @@
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
       <td>Character.AI и Gemini 1.5</td>
-      <td>Отсутствует</td>
+      <td>No</td>
       <td>RU</td>
       <td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.0</td>
     </tr>
     <tr>
-      <td>2.1.1 (242804)<br>2.1.2 (242804)</td>
+      <td>2.1.1 (242804)<br>2.1.2 (242804)<br>2.2 (243006)</td>
       <td>Текстовый и голосовой</td>
       <td>Графический - Qt6</td>
       <td>Silero TTS</td>
       <td>Character.AI и Gemini 1.5</td>
-      <td>Присутствует</td>
-      <td>RU/EN</td><td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.1<br>https://github.com/Kajitsy/Emilia/releases/tag/2.1.2</td>
+      <td>:white_check_mark:</td>
+      <td>RU/EN</td><td>https://github.com/Kajitsy/Emilia/releases/tag/2.1.1<br>https://github.com/Kajitsy/Emilia/releases/tag/2.1.2<br>https://github.com/Kajitsy/Emilia/releases/tag/2.2</td>
+    </tr>
+    <tr>
+      <td>2.2.1 (243007)<br>2.2.2 (240308)</td>
+      <td>Текстовый и голосовой</td>
+      <td>Графический - Qt6</td>
+      <td>Character.AI, Silero TTS</td>
+      <td>Character.AI и Gemini 1.5</td>
+      <td>:white_check_mark:</td>
+      <td>RU/EN</td>
+      <td>https://github.com/Kajitsy/Emilia/releases/tag/2.2.1<br>https://github.com/Kajitsy/Emilia/releases/tag/2.2.1</td>
+    </tr>
+    <tr>
+      <td>2.2.3 (241108)</td>
+      <td>Текстовый и голосовой</td>
+      <td>Графический - Qt6</td>
+      <td>ElevenLabs, Character.AI, Silero TTS</td>
+      <td>Character.AI и Gemini 1.5</td>
+      <td>:white_check_mark:</td>
+      <td>RU/EN</td>
+      <td>https://github.com/Kajitsy/Emilia/releases/tag/2.2.3</td>
     </tr>
     <tr>
       <td rowspan="10">Emilia MicaStyle</td>
@@ -85,7 +105,7 @@
       <td>Графический - PySide6</td>
       <td>Silero TTS</td>
       <td>Character.AI и Gemini 1.5</td>
-      <td>Присутствует</td>
+      <td>:white_check_mark:</td>
       <td>RU/EN</td>
       <td>https://github.com/Kajitsy/Emilia/tree/EmiliaMicaStyle</td>
     </tr>
